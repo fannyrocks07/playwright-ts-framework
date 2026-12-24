@@ -1,0 +1,20 @@
+node_modules/
+
+# Environments: only the example is committed
+envs/.env
+envs/.env.*
+!envs/.env.example
+
+# Test output
+test-results/
+reports/
+allure-results/
+allure-report/
+playwright/.cache/
+playwright/.auth/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
