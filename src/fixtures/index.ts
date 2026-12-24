@@ -3,6 +3,7 @@ import { env, type Env } from '../../config/env';
 import { LoginPage } from '../pages/LoginPage';
 import { InventoryPage } from '../pages/InventoryPage';
 import { AuthClient } from '../api/AuthClient';
+import { BookingClient } from '../api/BookingClient';
 
 /**
  * Custom fixtures. Tests import `test` and `expect` from here, never from
@@ -16,6 +17,7 @@ type Fixtures = {
   /** Inventory page already authenticated with the default user. */
   loggedInInventoryPage: InventoryPage;
   authClient: AuthClient;
+  bookingClient: BookingClient;
 };
 
 export const test = base.extend<Fixtures>({
@@ -42,6 +44,10 @@ export const test = base.extend<Fixtures>({
   // `request` is Playwright's built-in APIRequestContext, already bound to the project's baseURL.
   authClient: async ({ request }, use) => {
     await use(new AuthClient(request));
+  },
+
+  bookingClient: async ({ request }, use) => {
+    await use(new BookingClient(request));
   },
 });
 
