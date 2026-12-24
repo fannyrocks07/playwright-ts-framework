@@ -16,6 +16,13 @@ export abstract class BaseApiClient {
     ).toBe(expectedStatus);
     return (await response.json()) as T;
   }
+
+  protected async expectStatus(response: APIResponse, expected: number): Promise<void> {
+    expect(
+      response.status(),
+      `${response.url()} → expected HTTP ${expected}, got ${response.status()}: ${await safeText(response)}`,
+    ).toBe(expected);
+  }
 }
 
 async function safeText(response: APIResponse): Promise<string> {
