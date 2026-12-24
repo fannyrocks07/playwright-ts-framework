@@ -1,0 +1,35 @@
+{
+  "name": "playwright-ts-framework",
+  "version": "0.1.0",
+  "description": "Generic, configurable test automation framework built with Playwright + TypeScript (UI + API).",
+  "private": true,
+  "license": "MIT",
+  "author": "Estefania Palacios (fannyrocks07)",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --project=ui-chromium",
+    "test:api": "playwright test --project=api",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:headed": "playwright test --project=ui-chromium --headed",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report reports/html",
+    "allure:generate": "allure generate allure-results -o reports/allure",
+    "allure:open": "allure open reports/allure",
+    "typecheck": "tsc --noEmit",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test:unit": "playwright test --project=unit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "allure": "^3.34.1",
+    "allure-playwright": "^3.16.0",
+    "dotenv": "^18.0.10",
+    "prettier": "^3.10.2",
+    "typescript": "^7.0.2"
+  }
+}
