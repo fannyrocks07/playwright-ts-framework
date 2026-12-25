@@ -15,14 +15,14 @@ export class BookingClient extends BaseApiClient {
   async update(bookingId: number, booking: Booking, token: string): Promise<Booking> {
     const response = await this.request.put(`/booking/${bookingId}`, {
       data: booking,
-      headers: this.authHeaders(token), // 👈 aquí
+      headers: this.authHeaders(token),
     });
     return bookingSchema.parse(await this.json(response));
   }
 
   async delete(bookingId: number, token: string): Promise<void> {
     const response = await this.request.delete(`/booking/${bookingId}`, {
-      headers: this.authHeaders(token), // 👈 y aquí
+      headers: this.authHeaders(token),
     });
 
     // Restful-Booker answers 201 (not 200/204) on a successful delete.

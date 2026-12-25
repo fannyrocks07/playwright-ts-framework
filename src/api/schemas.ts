@@ -6,8 +6,8 @@ export const bookingSchema = z.strictObject({
   totalprice: z.number(),
   depositpaid: z.boolean(),
   bookingdates: z.strictObject({
-    checkin: z.string(),
-    checkout: z.string(),
+    checkin: z.iso.date(),
+    checkout: z.iso.date(),
   }),
   additionalneeds: z.string().optional(),
 });
