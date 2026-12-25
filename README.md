@@ -181,7 +181,7 @@ In CI both reports are uploaded as build artifacts, plus traces for failed tests
 - [x] POM + fixtures, env config, UI/API login tests, retry helper, HTML/Allure reports, CI
 - [ ] Authenticated `storageState` setup project to skip UI login
 - [ ] Cart and checkout flows (SauceDemo)
-- [ ] Booking CRUD with schema validation (Restful-Booker)
+- [x] Booking CRUD with schema validation (Restful-Booker)
 - [ ] ESLint with `eslint-plugin-playwright`
 - [ ] Publish the Allure report to GitHub Pages
 - [ ] Cross-browser matrix (Firefox, WebKit)
