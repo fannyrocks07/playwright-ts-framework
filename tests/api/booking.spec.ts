@@ -1,6 +1,6 @@
 import { test, expect } from '@fixtures';
 import { isTokenResponse } from '@api/AuthClient';
-import type { Booking } from '@api/BookingClient';
+import type { Booking } from '@api/schemas';
 
 const newBooking: Booking = {
   firstname: 'Fanny',
